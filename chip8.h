@@ -13,6 +13,7 @@ typedef struct {
     uint8_t sound_timer;
     uint8_t display[64 * 32];
     uint8_t keypad[16];
+    uint8_t draw_flag;
 }Chip8;
 
 // ------The Three Functions-------//
