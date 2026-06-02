@@ -19,5 +19,5 @@ typedef struct {
 // ------The Three Functions-------//
 
 void chip8_init(Chip8* c);
-void chip8_loadrom(Chip8* c, char* path);
+int chip8_loadrom(Chip8* c, char* path);
 void chip8_cycle(Chip8* c);
